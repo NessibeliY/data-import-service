@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS records (
+    id BIGSERIAL PRIMARY KEY,
+    hash CHAR(64) NOT NULL UNIQUE,
+    job_id UUID NOT NULL,
+    row_content TEXT NOT NULL,
+    created_at TIMESTAMP DEFAULT NOW()
+);
